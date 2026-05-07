@@ -51,9 +51,11 @@ img.main_img{
     height: auto;
     position: relative;
     display: block;
+    border-top: 8px solid rgba(245, 222, 179, 0.65);
+    border-bottom: 8px solid rgba(245, 222, 179, 0.65);
 }
 
-h1{
+.main h1 {
     position: absolute;
     top: 8%; /* меняй это значение, чтобы сдвигать вверх/вниз */
     left: 58%; /* меняй это, чтобы сдвигать влево/вправо */
@@ -64,7 +66,7 @@ h1{
     background: wheat; /* фон для читаемости */
 }
 
-p {
+.main p {
     position: absolute;
     top: 17.2%; /* меняй это значение, чтобы сдвигать вверх/вниз */
     left: 72%; /* меняй это, чтобы сдвигать влево/вправо */
@@ -75,8 +77,7 @@ p {
     background: wheat; /* фон для читаемости */
 }
 
-h1,
-p {
+.main h1, .main p {
   padding: 6px 10px;
   background: rgba(245, 222, 179, 0.65);
   border-radius: 10px;
@@ -104,4 +105,40 @@ p {
 .sss:hover{
     text-decoration: none;
     background-color: #b08551;
+}
+
+.дорожник {
+    display: flex;
+    align-items: flex-start;
+}
+
+.под-тема{
+    width: 50%;
+    height: auto;
+    position: relative;
+    display: block;
+    padding: 100px 0 ;
+}
+
+.text-container {
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    padding-left: 80px;
+    padding-right: 80px;
+    padding-top: 90px;
+}
+
+h2{
+    margin: 0;
+    color: #303030; /* цвет текста */
+    font-size: 45px; /* размер текста */
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5); /* тень для видимости */
+}
+
+.text-container p {
+    margin-top: 10px;
+    color: #303030;
+    font-size: 21px;
+    line-height: 1.5;
 }
